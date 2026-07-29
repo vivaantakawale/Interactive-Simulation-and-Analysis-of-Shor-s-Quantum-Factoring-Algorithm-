@@ -1,1 +1,1 @@
-# Interactive-Simulation-and-Analysis-of-Shor-s-Quantum-Factoring-Algorithm-
+# Interactive-Shors-Quantum-Factoring-Algorithm-Simulation
